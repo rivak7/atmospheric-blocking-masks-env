@@ -1,0 +1,10 @@
+{
+  "run_id": 7427,
+  "agent": "nop",
+  "model": null,
+  "trial_name": "atmospheric-blocking-masks__42SYBAb",
+  "reward": 0.0,
+  "started_at": "2026-11-13T18:35:11.742195Z",
+  "finished_at": "2026-11-13T18:54:06.676950Z",
+  "exception": null
+}

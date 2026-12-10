@@ -1,0 +1,10 @@
+{
+  "run_id": 7810,
+  "agent": "codex",
+  "model": "gpt-6.1-sol",
+  "trial_name": "atmospheric-blocking-masks__Xw5cBza",
+  "reward": 1.0,
+  "started_at": "2026-11-17T09:15:55.201433Z",
+  "finished_at": "2026-11-17T09:38:09.817310Z",
+  "exception": null
+}

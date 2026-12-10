@@ -1,0 +1,10 @@
+{
+  "run_id": 6834,
+  "agent": "nop",
+  "model": null,
+  "trial_name": "atmospheric-blocking-masks__Zm55ATX",
+  "reward": 0.0,
+  "started_at": "2026-11-07T07:42:07.948223Z",
+  "finished_at": "2026-11-07T07:44:40.116363Z",
+  "exception": null
+}

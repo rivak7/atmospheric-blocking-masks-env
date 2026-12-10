@@ -1,0 +1,75 @@
+schema_version = "1.4"
+artifacts = [{ source = "/app", destination = "app" }]
+
+[task]
+name = "rishabh/atmospheric-blocking-masks"
+version = "2.0.0"
+description = "Predict daily Northern Hemisphere winter blocking masks from ERA5 surface fields, given seven labeled winters and a pretrained checkpoint that estimates 500 hPa height."
+authors = [{ name = "Rishabh Vakil" }]
+keywords = ["climate", "atmospheric-blocking", "segmentation", "scientific-ml", "fine-tuning", "netcdf"]
+
+[metadata]
+difficulty = "medium"
+category = "scientific-ml"
+
+[verifier]
+timeout_sec = 1200.0
+# NETWORK: the platform resolves what you declare here against its own
+# baseline; it does not simply trust it, and it no longer simply strips it.
+#
+#   [environment] / [agent] network_mode — pick one:
+#     "allowlist"  (default, and the default if you declare nothing) — the
+#                  platform's baseline hosts plus anything you add in
+#                  allowed_hosts below, merged additively so your hosts are
+#                  written down in this repo and visible in review. During
+#                  the run (agent or solve.sh) only the platform's model
+#                  broker and your hosts are reachable; npm is open just
+#                  while the agent CLI installs, so bake the packages the
+#                  task needs into the image. Normal scrutiny.
+#     "no-network" — fully offline. Everything the task needs must be baked
+#                    into the image. The cleanest thing to review; prefer it
+#                    when the task doesn't genuinely need egress. One caveat:
+#                    an installed agent (claude-code/codex) cannot run fully
+#                    offline — the CLI bootstraps over the network and model
+#                    calls go through the platform broker — so on MODEL runs
+#                    the platform upgrades the agent phases to an infra-only
+#                    allowlist (broker + CLI install hosts, recorded on the
+#                    run). Your task world gets no other egress; oracle/nop
+#                    runs and the verifier keep no-network exactly as
+#                    declared. Want one policy for every run kind? Use
+#                    "allowlist" with allowed_hosts = [] (baseline-only).
+#     "public"     — unrestricted egress. Allowed, but it is the loudest thing
+#                    in this file: it is recorded on every run, flagged in the
+#                    run's event log, and reviewers are expected to ask why the
+#                    task cannot be expressed with an allowlist. Use it only
+#                    when the set of hosts genuinely isn't knowable up front.
+#   [agent].network_mode, when set, also becomes the environment baseline.
+#
+#   [verifier].network_mode — defaults to "no-network" and should stay there.
+#     A verifier with egress is the shape most useful for cheating (fetch the
+#     answers, phone the reward home, ship out whatever the agent left behind),
+#     so: "public" is NEVER granted here (it is downgraded to an allowlist),
+#     and any opt-in is recorded as a warning on every run of this task and
+#     will be looked at closely. The one case that survives review is an
+#     LLM-judge verifier, which gets the model provider hosts and nothing else.
+#
+# A docker-compose environment on a backend that runs it as docker-in-docker
+# cannot enforce egress control at all; such a task is run as "public" and the
+# degradation is recorded on the run.
+network_mode = "no-network"
+
+[agent]
+timeout_sec = 14400.0
+
+[environment]
+network_mode = "allowlist"
+allowed_hosts = []
+build_timeout_sec = 1200.0
+os = "linux"
+# Resources each sandbox gets (Terminal-Bench 2.0 defaults). cpus is a hard
+# limit: raise it if the task needs more cores.
+cpus = 8
+memory_mb = 32768
+storage_mb = 10240
+gpus = 1
+gpu_types = ["A100-80GB"]

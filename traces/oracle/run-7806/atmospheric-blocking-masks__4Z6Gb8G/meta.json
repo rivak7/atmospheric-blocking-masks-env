@@ -1,0 +1,10 @@
+{
+  "run_id": 7806,
+  "agent": "oracle",
+  "model": null,
+  "trial_name": "atmospheric-blocking-masks__4Z6Gb8G",
+  "reward": 1.0,
+  "started_at": "2026-11-17T08:58:55.582782Z",
+  "finished_at": "2026-11-17T09:01:06.518090Z",
+  "exception": null
+}

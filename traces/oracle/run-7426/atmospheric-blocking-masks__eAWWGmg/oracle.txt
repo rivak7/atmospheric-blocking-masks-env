@@ -1,0 +1,24 @@
+epoch 1 train_loss=0.428397 val_f1=0.318839 cutoff=0.60
+epoch 2 train_loss=0.231468 val_f1=0.484633 cutoff=0.65
+epoch 3 train_loss=0.187304 val_f1=0.520815 cutoff=0.70
+epoch 4 train_loss=0.172705 val_f1=0.523228 cutoff=0.65
+epoch 5 train_loss=0.165706 val_f1=0.539590 cutoff=0.65
+epoch 6 train_loss=0.160638 val_f1=0.549242 cutoff=0.75
+epoch 7 train_loss=0.152383 val_f1=0.557248 cutoff=0.75
+epoch 8 train_loss=0.153248 val_f1=0.566663 cutoff=0.70
+epoch 9 train_loss=0.139983 val_f1=0.558224 cutoff=0.80
+epoch 10 train_loss=0.147737 val_f1=0.556369 cutoff=0.60
+epoch 11 train_loss=0.139644 val_f1=0.557258 cutoff=0.70
+epoch 12 train_loss=0.130658 val_f1=0.534333 cutoff=0.70
+epoch 13 train_loss=0.134805 val_f1=0.550324 cutoff=0.70
+epoch 14 train_loss=0.131774 val_f1=0.581872 cutoff=0.75
+epoch 15 train_loss=0.131031 val_f1=0.566105 cutoff=0.80
+epoch 16 train_loss=0.126420 val_f1=0.589045 cutoff=0.60
+epoch 17 train_loss=0.121645 val_f1=0.568213 cutoff=0.70
+epoch 18 train_loss=0.122248 val_f1=0.602660 cutoff=0.70
+epoch 19 train_loss=0.118796 val_f1=0.588301 cutoff=0.75
+epoch 20 train_loss=0.118951 val_f1=0.589612 cutoff=0.80
+validation F1=0.602660 cutoff=0.70
+wrote 2018-2019.nc (90, 37, 144) blocked=0.044455
+wrote 2019-2020.nc (91, 37, 144) blocked=0.053225
+wrote 2020-2021.nc (90, 37, 144) blocked=0.093900

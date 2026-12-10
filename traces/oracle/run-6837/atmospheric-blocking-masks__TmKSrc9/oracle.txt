@@ -1,0 +1,4 @@
+validation F1=0.698163 cutoff=0.86
+wrote 2018-2019.nc (90, 37, 144) blocked=0.030399
+wrote 2019-2020.nc (91, 37, 144) blocked=0.030597
+wrote 2020-2021.nc (90, 37, 144) blocked=0.034174
